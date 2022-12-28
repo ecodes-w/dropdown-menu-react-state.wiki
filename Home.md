@@ -37,5 +37,5 @@ Here is a review of the code:
 
 * This pattern occurs in React all the time! The more that you see it, the more that its elegance will become clear.
 
-* Being introduced to this pattern is your first step towards understanding how React apps fit together! You’ll get more practice using it throughout this course, as well as in the course after this one.
+* Being introduced to this pattern is your first step towards understanding how React apps fit together! 
 
